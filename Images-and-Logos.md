@@ -9,6 +9,9 @@
 <img width="1286" src="https://user-images.githubusercontent.com/40417991/191641371-1987ad2a-ca47-4fea-8ed9-8513e4158224.png" alt="Plugin-screenshots-off-toggle-arrow">
 <img width="1286" src="https://user-images.githubusercontent.com/40417991/191645124-67f347a7-e89e-479f-b123-fb56e68d0c7f.png" alt="Plugin-inspector-panel">
 
+# Gifs
+<img src = "https://giphy.com/gifs/BtHoPpsZwbBMx04Ee2">
+
 
 
 
