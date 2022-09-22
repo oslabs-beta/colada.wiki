@@ -1,6 +1,7 @@
 # Screenshots
 <img width="1286" alt="Plugin-timeline_cropped" src="https://user-images.githubusercontent.com/34523493/191631801-4752c83c-37ac-4338-8b4a-b60e263c8bf2.png">
-![Extension-time-travel_cropped](https://user-images.githubusercontent.com/34523493/191632061-3c56e98d-fcf7-4ef7-b888-67cae8b4ac6d.png)
+<img width="1286" alt="Plugin-timeline_cropped" src="https://user-images.githubusercontent.com/34523493/191632061-3c56e98d-fcf7-4ef7-b888-67cae8b4ac6d.png">
+
 
 
 
