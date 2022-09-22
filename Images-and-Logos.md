@@ -10,7 +10,7 @@
 <img width="1286" src="https://user-images.githubusercontent.com/40417991/191645124-67f347a7-e89e-479f-b123-fb56e68d0c7f.png" alt="Plugin-inspector-panel">
 
 # Gifs
-<img src = "https://giphy.com/gifs/BtHoPpsZwbBMx04Ee2">
+<img src = "https://media.giphy.com/media/BtHoPpsZwbBMx04Ee2/giphy.gif">
 
 
 
