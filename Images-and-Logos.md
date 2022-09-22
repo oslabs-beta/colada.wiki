@@ -1,8 +1,11 @@
 # Screenshots
 <img width="1286" alt="Plugin-timeline_cropped" src="https://user-images.githubusercontent.com/34523493/191631801-4752c83c-37ac-4338-8b4a-b60e263c8bf2.png">
-<img width="1286" alt="Plugin-timeline_cropped" src="https://user-images.githubusercontent.com/34523493/191632061-3c56e98d-fcf7-4ef7-b888-67cae8b4ac6d.png">
-
-
+<img width="1286" alt="Extension-timeline_cropped" src="https://user-images.githubusercontent.com/34523493/191632061-3c56e98d-fcf7-4ef7-b888-67cae8b4ac6d.png">
+<img width="1286" alt="Extension-timeline" src="https://user-images.githubusercontent.com/34523493/191632172-9a2615f9-ac85-4c26-9bcc-14435014c8e1.png">
+<img width="1286" alt="Extension-timeline-s" src="https://user-images.githubusercontent.com/34523493/191632177-fe2eaf91-98d0-4589-bad5-8af6ad628e99.png">
+<img width="1286" alt="Plugin-timeline" src="https://user-images.githubusercontent.com/34523493/191632184-d7a8fc63-707a-4318-a592-b416c61481c1.png">
+<img width="1286" alt="Plugin-timeline-with-devtool-selection" src="https://user-images.githubusercontent.com/34523493/191632325-90b59bd9-db50-4ab9-a04b-daab7d7e3d9f.png">
+<img width="1286" alt="Plugin-screenshots-off-toggle" src="https://user-images.githubusercontent.com/34523493/191632314-ab6784ef-a72c-4c7b-8db7-090c9c55a03d.png">
 
 
 # Logos
