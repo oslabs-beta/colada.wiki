@@ -5,7 +5,9 @@
 <img width="1286" alt="Extension-timeline-s" src="https://user-images.githubusercontent.com/34523493/191632177-fe2eaf91-98d0-4589-bad5-8af6ad628e99.png">
 <img width="1286" alt="Plugin-timeline" src="https://user-images.githubusercontent.com/34523493/191632184-d7a8fc63-707a-4318-a592-b416c61481c1.png">
 <img width="1286" alt="Plugin-timeline-with-devtool-selection" src="https://user-images.githubusercontent.com/34523493/191632325-90b59bd9-db50-4ab9-a04b-daab7d7e3d9f.png">
-<img width="1286" src="https://user-images.githubusercontent.com/40417991/191641294-ca67687f-ba98-4865-9d87-cbc06fbe3526.png" alt="Plugin-screenshots-off-toggle"
+<img width="1286" src="https://user-images.githubusercontent.com/40417991/191641294-ca67687f-ba98-4865-9d87-cbc06fbe3526.png" alt="Plugin-screenshots-off-toggle">
+<img width="1286" src="https://user-images.githubusercontent.com/40417991/191641371-1987ad2a-ca47-4fea-8ed9-8513e4158224.png" alt="Plugin-screenshots-off-toggle">
+
 
 
 
