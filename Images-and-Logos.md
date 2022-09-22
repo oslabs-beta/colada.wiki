@@ -18,6 +18,7 @@
 
 
 # Logos
+![Colada_240x240](https://user-images.githubusercontent.com/40417991/191816331-f952420f-c581-4b77-ac80-b9866be79749.png)
 ![Colada_cropped](https://user-images.githubusercontent.com/34523493/191631986-6d939e9c-6ec5-4c9b-8cb9-ffbef512d33e.png)
 ![Colada_128](https://user-images.githubusercontent.com/34523493/191631808-4dee4315-2638-4214-9c4f-c074316d969e.png)
 ![Colada_48](https://user-images.githubusercontent.com/34523493/191631809-ae1daf11-732c-4580-a83a-45055702f184.png)
