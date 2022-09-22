@@ -21,4 +21,6 @@
 ![Colada_cropped](https://user-images.githubusercontent.com/34523493/191631986-6d939e9c-6ec5-4c9b-8cb9-ffbef512d33e.png)
 ![Colada_128](https://user-images.githubusercontent.com/34523493/191631808-4dee4315-2638-4214-9c4f-c074316d969e.png)
 ![Colada_48](https://user-images.githubusercontent.com/34523493/191631809-ae1daf11-732c-4580-a83a-45055702f184.png)
-![Colada_16](https://user-images.githubusercontent.com/34523493/191631810-3d1e13e5-1d91-4ef2-bf6e-2ead0d0392f5.png)
+![Colada_16](https://user-images.githubusercontent.
+<img src="https://user-images.githubusercontent.com/40417991/191815177-e2d22175-24a0-435a-a3d6-716b2199ff20.png" alt="240 by 240 logo">
+
